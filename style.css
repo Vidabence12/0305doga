@@ -1,0 +1,43 @@
+body{
+    background-color:#FFE4B5;
+    color:#000080;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    text-align:center;
+}
+
+.emberkep{
+    display:block;
+    margin:auto;
+    border:1px solid black;
+}
+
+.kozep{
+    text-align:center;
+}
+
+.jobbra{
+    float:right;
+    margin:10px;
+}
+
+hr{
+    width:400px;
+    margin:auto;
+}
+
+table{
+    width:700px;
+    margin:auto;
+}
+
+td{
+    vertical-align:top;
+    padding:10px;
+}
+
+.vissza{
+    margin-top:20px;
+}
